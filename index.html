@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="mainHeading">DashBoard</div>
+        <div class="searchBox-Transactions">
+            <input type="text" placeholder="Search-Transaction">
+        </div>
+
+        <div class="balance">
+            <span>Balance</span>
+            <div class="amount">$200</div>
+        </div>
+        <div class="expense">
+            <span>Expense</span>
+            <div class="amount">$50</div>
+        </div>
+        <div class="transactions">
+            <span>Transactions</span>
+            <div class="amount">34</div>
+        </div>
+        <div class="recent-Transactions">
+            <div class="functions">
+                <h4>Recent-Transactions</h4>
+                <input type="text" placeholder="search category">
+                <select name="sort" id="sort">
+                    <option value="Date">Date</option>
+                    <option value="Date">Amount</option>
+                </select>
+            </div>
+            <div class="transactions-history">
+                <div class="transaction-name">
+                    Hardcode-expense
+                    <span>category</span>
+                </div>
+                <div>00/00/0000</div>
+                <div>+$40</div>
+                <div>
+                    <button>dlt</button>
+                    <button>edit</button>
+                </div>
+            </div>
+        </div>
+        <div class="add-Transactions">
+            <form >
+                Add Transaction
+                <div><button>Expense</button><button>Income</button></div>
+                
+                <label for="title">Title</label>
+                <input type="text" id="title" placeholder="Enter title(E.g. Lunch, Salary)">
+            
+                <label for="amount">Amount</label>
+                <input type="number" placeholder="Enter Amount" id="amount">
+
+                <label for="category">Category</label>
+                <select name="Select Category" id="category">
+                    <option value="food">food</option>
+                    <option value="travel">travel</option>
+                    <option value="fitness">fitness</option>
+                    <option value="wants">wants</option>
+                    <option value="miscellaneous">miscellaneous</option>
+                </select>
+
+                <label for="date-transaction">Date</label>
+                <input type="date" id="date-transaction">
+
+                <input type="submit" value="Add-Transaction">
+            </form>
+        </div>
+    </header>
+    <script src="script.js"></script>
+</body>
+</html>
